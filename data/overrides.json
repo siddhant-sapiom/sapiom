@@ -1,0 +1,14 @@
+{
+  "_note": "Judgment calls after checking subagent rows (2026-11-28).",
+  "Duckbill": {
+    "ends_at": "assisted",
+    "_why": "humans execute; whose card pays unverified"
+  },
+  "Tab": {
+    "in_house_payments": "yes",
+    "_why": "runs its own card vault"
+  },
+  "Wizard": {
+    "in_house_payments": "yes"
+  }
+}

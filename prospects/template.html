@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: letter landscape; margin: 0.3in; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color:#14161A; font-size:5.9pt; margin:0; }
+.pg1 { page-break-after: always; font-size:8.6pt; line-height:1.35; }
+.pg1 h1 { font-size:20pt; margin:0 0 4px; letter-spacing:-.01em; }
+.kicker { font-size:8pt; color:#666; margin:0 0 12px; }
+.test { font-size:11.5pt; margin:0 0 14px; color:#333; } .test b { color:#14161A; }
+.cols { display:flex; gap:18px; } .col { flex:1; }
+h2 { font-size:9pt; text-transform:uppercase; letter-spacing:.06em; color:#555; border-bottom:1.2px solid #14161A; padding-bottom:2px; margin:0 0 6px; }
+.why p { margin:0 0 7px; } .why b { display:block; }
+.score td { padding:2px 4px; font-size:8.2pt; border-bottom:0.5px solid #ddd; } .score td.p { text-align:right; font-weight:700; width:34px; }
+.funnel { display:flex; gap:6px; margin:4px 0 10px; } .funnel div { flex:1; background:#EEF1F4; padding:6px; text-align:center; font-size:7.6pt; color:#444; } .funnel b { display:block; font-size:13pt; color:#14161A; }
+.week p { margin:0 0 5px; }
+h1.l { font-size:12.5pt; margin:0 0 2px; } .sub { font-size:7.8pt; color:#444; margin:0 0 4px; }
+table.list { width:100%; border-collapse:collapse; table-layout:fixed; }
+.list th { text-align:left; font-size:6.6pt; text-transform:uppercase; letter-spacing:.04em; color:#555; border-bottom:1.2px solid #14161A; padding:2px 4px; }
+.list td { vertical-align:top; padding:1px 4px; border-bottom:0.5px solid #ddd; line-height:1.1; }
+tr.g td { background:#EEF1F4; font-weight:700; font-size:7.2pt; padding:2.5px 4px; border-bottom:none; }
+.n { color:#888; } .m { color:#555; } .q { font-style:italic; } .s { text-align:center; font-weight:700; }
+.st { color:#14161A; font-weight:600; } .w { color:#2b6; }
+.foot { margin-top:4px; font-size:6.6pt; color:#444; }
+</style></head><body>
+<div class="pg1">
+<h1>The best agents stop one click short of the sale.</h1>
+<p class="kicker">Siddhant Tiwary · siddhanttiwary.com · Open application to Sapiom: Platform Partnerships Associate (Agent Checkout) · Nov 2026</p>
+<p class="test">So the question that finds Sapiom's next platforms: <b>where does the agent stop, at a recommendation or at a receipt?</b></p>
+<div class="cols">
+<div class="col why"><h2>Why that test works</h2>
+<p><b>1. The handoff is where the money leaks.</b>Every step between "found it" and "bought it" loses buyers (online checkout abandonment runs around 70%), and the platform's commission goes with them. An agent that links out gives away the most valuable step of its own funnel.</p>
+<p><b>2. Other people's money is the hardest money to move.</b>Spending a consumer's card needs consent, per-user limits and a record of what was approved. Storing cards drags a startup into PCI scope. Sapiom keeps the card off the platform entirely.</p>
+<p><b>3. The long tail has no API.</b>An agent shopping across thousands of stores can't sign a deal with each one. A card at checkout, by browser or UCP, is the one credential every merchant takes.</p>
+<p><b>4. One integration, many wallets.</b>Sapiom is B2B2C: one platform brings thousands of users, each with their own card and budget. The bigger the user base, the more one integration is worth.</p>
+</div>
+<div class="col"><h2>The scoring model (out of 100)</h2>
+<table class="score">
+<tr><td>Where the agent stops: links out 30, user pays by hand 26, already buys 12</td><td class="p">30</td></tr>
+<tr><td>Spends the end user's own money (vs a business's)</td><td class="p">15</td></tr>
+<tr><td>Long tail of merchants, not one partner</td><td class="p">15</td></tr>
+<tr><td>Consumer-scale user base</td><td class="p">10</td></tr>
+<tr><td>Seed to Series A (B gets 6)</td><td class="p">10</td></tr>
+<tr><td>Why now: hiring payments, users asking it to buy, recent launch</td><td class="p">10</td></tr>
+<tr><td>Says publicly it wants the agent to buy</td><td class="p">5</td></tr>
+<tr><td>No in-house payments team</td><td class="p">5</td></tr>
+</table>
+<p style="font-size:7.6pt;color:#555;margin:4px 0 10px">Excluded: Sapiom's partners and backers, agent-payment competitors, and late-stage companies that build checkout in-house. A shared investor adds up to 5 as a warm path.</p>
+<h2>How I found them</h2>
+<div class="funnel"><div><b>{{VERIFIED}}</b>agent platforms checked by hand</div><div><b>{{N}}</b>best fits, next page</div><div><b>{{LINKOUT}}</b>of the {{N}} still stop before the receipt</div></div>
+</div>
+<div class="col week"><h2>What I'd do in week one</h2>
+<p><b>Mon:</b> use each of the top 10 agents myself, end to end, and screenshot exactly where it hands me a link.</p>
+<p><b>Tue–Wed:</b> send the {{TOPA}} tier-A notes, each showing that founder their own handoff moment and a 30-second mock of the same flow ending in a Sapiom receipt.</p>
+<p><b>Thu:</b> build a "will Sapiom work on my merchants?" sheet for each reply, run through the Check a merchant endpoint on their top 20 stores.</p>
+<p><b>Fri:</b> re-score with replies and write up which segment converts fastest, plus every docs question a builder asked.</p>
+<p style="margin-top:10px;color:#444">Model, data and sources: github.com/siddhanttiwary25-eng/sapiom-prospects. Rerunning it on new leads takes one command.</p>
+</div>
+</div>
+</div>
+<h1 class="l">{{N}} agent platforms one click short of the sale</h1>
+<p class="sub">Ranked by the model on page 1. "Stops at" is what I saw on each product's site, app listing, demo or press (sources in the repo). First notes are written as a Sapiom associate.</p>
+<table class="list"><colgroup><col style="width:2.3%"><col style="width:12%"><col style="width:14%"><col style="width:30%"><col style="width:37%"><col style="width:4.7%"></colgroup>
+<tr><th>#</th><th>Person</th><th>Company · stage</th><th>What the agent does</th><th>First note I'd send</th><th>Fit</th></tr>
+{{ROWS}}
+</table>
+<p class="foot">A = 75+, B = 60–74. Nothing here has been sent to anyone.</p>
+</body></html>

@@ -1,0 +1,62 @@
+{
+  "_note": "Exact names only. Sapiom's own partners/backers, payment-infra competitors, and late-stage cos that build payments in-house.",
+  "sapiom_partners_or_backers": [
+    "Anchor",
+    "Anchor Browser",
+    "Kernel",
+    "Browserbase",
+    "Browser Use",
+    "Shopify",
+    "Visa",
+    "Okta",
+    "Anthropic",
+    "Coinbase",
+    "Dragonfly",
+    "Accel",
+    "Menlo Ventures"
+  ],
+  "competitors": [
+    "Crossmint",
+    "Skyfire",
+    "Payman",
+    "Nekuda",
+    "Catena",
+    "Catena Labs",
+    "Natural",
+    "Lobster.cash",
+    "Rye",
+    "Firmly",
+    "Basis Theory",
+    "Prava",
+    "Stripe",
+    "Henry Labs",
+    "Sapiom",
+    "Proxy",
+    "Allowance",
+    "o11",
+    "Paid",
+    "Nevermined",
+    "Privacy.com",
+    "Slash"
+  ],
+  "late_stage": [
+    "OpenAI",
+    "Perplexity",
+    "Amazon",
+    "Google",
+    "Klarna",
+    "PayPal",
+    "Honey",
+    "Capital One Shopping",
+    "Instacart",
+    "DoorDash",
+    "Expedia",
+    "Booking Holdings",
+    "Kayak",
+    "Navan",
+    "Rocket Money"
+  ],
+  "shut_down": [
+    "Ollie"
+  ]
+}
