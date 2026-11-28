@@ -1,4 +1,4 @@
-# sapiom-prospects
+# sapiom
 
 Which AI agent platforms need [Sapiom](https://www.sapiom.ai) most? A small, rerunnable prospect model built for my open application to Sapiom (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
